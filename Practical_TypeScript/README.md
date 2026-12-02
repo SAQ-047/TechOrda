@@ -23,3 +23,7 @@ npm run dev:01
 | 10. Контракты типизированного dashboard | [10-typed-dashboard-contracts](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/10-typed-dashboard-contracts) | `npm run dev:10` | http://127.0.0.1:5210/ |
 
 Отрицательные примеры находятся в `typechecks` и входят в tsconfig, но не импортируются приложением. Пустые/повреждённые данные — локальные fixtures; сетевых API нет.
+
+## Проверка курса
+
+2 декабря 2026 года: TypeScript 7.0.2, строгий `tsc --noEmit` для всех десяти шагов, production-сборки, 20 браузерных сценариев (dev/production) и 15 индивидуальных проверок отрицательных примеров — PASS. Все приложения содержат менее 250 непустых строк собственного кода. Compile-time примеры не включены в runtime-бандлы.
