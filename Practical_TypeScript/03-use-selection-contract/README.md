@@ -1,6 +1,6 @@
 # 03. Тип результата custom hook
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/03-use-selection-contract) · [Код для LMS](LMS.md)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/03-use-selection-contract) · [Код для LMS](LMS.md) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/d2c684b9aa54024af8afdf10a7114f9285eaf4a7)
 
 Публичный Selection описывает selectedId: string | null, select(id: string) и reset(): void. useSelection вызывается один раз на верхнем уровне App. Его результат передан двум разным представлениям — карточкам и select; так они используют одно состояние без копирования логики. Вызов двух независимых экземпляров hook дал бы два отдельных состояния.
 

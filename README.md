@@ -13,6 +13,19 @@ npm run dev:01
 
 Команды остальных заданий, объяснения и материалы для LMS находятся в README соответствующего курса.
 
+## Папки заданий по TypeScript
+
+- [01. Props и состояние карточки](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/01-props-state-contract)
+- [02. События и значения формы](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/02-typed-form-events)
+- [03. Тип результата custom hook](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/03-use-selection-contract)
+- [04. Generic-функция группировки](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/04-generic-group-by)
+- [05. Generic-таблица с ключом строки](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/05-generic-table-row-keys)
+- [06. Utility types и разрешённое изменение](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/06-utility-types-course-edit)
+- [07. DTO в модель интерфейса](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/07-dto-ui-model)
+- [08. Runtime-проверка внешних данных](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/08-validate-unknown-courses)
+- [09. Типизированная форма редактирования](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/09-typed-course-edit-form)
+- [10. Контракты типизированного dashboard](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/10-typed-dashboard-contracts)
+
 ## Папки заданий по React
 
 - [01. Render и commit на счётчике](https://github.com/SAQ-047/TechOrda/tree/main/Advanced_React/01-render-commit-counter)

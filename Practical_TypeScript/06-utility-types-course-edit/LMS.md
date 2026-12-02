@@ -1,6 +1,6 @@
 # 06. Utility types и разрешённое изменение
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/06-utility-types-course-edit)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/06-utility-types-course-edit) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/7df3c409f798553df7fe3c9fd22f675747c676f8)
 
 CoursePreview = Pick<Course, id/title/seats>, CourseEdit = Partial<Pick<Course, title/seats>>. applyEdit принимает Readonly<Course>, возвращает новый объект и явно выбирает только title/seats. ?? сохраняет допустимый 0. Дополнительное ограничение generic-параметра запрещает лишние поля даже у заранее созданной переменной. Readonly не служит оправданием мутации входа.
 

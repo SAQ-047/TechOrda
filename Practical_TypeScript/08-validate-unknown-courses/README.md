@@ -1,6 +1,6 @@
 # 08. Runtime-проверка внешних данных
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/08-validate-unknown-courses) · [Код для LMS](LMS.md)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/08-validate-unknown-courses) · [Код для LMS](LMS.md) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/79610ff75884bb13ab137adcba25d0412cdecf36)
 
 parseCourses принимает unknown и возвращает discriminated union: ok/data либо ok/error. Проверяются массив, объект каждой строки, непустые после trim id/title, известная category, целые seats>=0 и version>=1. На первой ошибке возвращаются путь и описание; частично проверенный массив наружу не выдаётся. Course[] создаётся из проверенных полей, приведений типа нет.
 

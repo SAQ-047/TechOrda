@@ -1,6 +1,6 @@
 # 01. Props и состояние карточки
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/01-props-state-contract)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/01-props-state-contract) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/d06f7e3bfacb9f827ebab4e61f732c6076171036)
 
 Course задаёт id/title строками, category — объединением трёх литералов, seats/version — числами. CourseCardProps явно описывает курс, selectedId: string | null и onSelect(id: string): void. useState<string | null> позволяет сбросить выбор в null; это состояние явно показано в UI. Локальный JSON не приводится к Course[]: его статически известные поля копируются после проверки category. Ограничения целочисленности проверяются на runtime-границе в задании 08.
 

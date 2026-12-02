@@ -1,6 +1,6 @@
 # 04. Generic-функция группировки
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/04-generic-group-by)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/04-generic-group-by) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/feff9b1316c2739a5f8d8781c1fb9b4e564456ec)
 
 groupBy<T> принимает readonly T[] и функцию строкового ключа, возвращая Record<string, T[]>. Каждая группа — новый массив; элементы остаются ссылками на исходные объекты, но функция их не изменяет. Object.hasOwn и defineProperty позволяют группировать также по __proto__, constructor и toString без использования унаследованных свойств. Пустой вход даёт обычный пустой объект.
 

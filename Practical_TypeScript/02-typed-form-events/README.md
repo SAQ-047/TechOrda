@@ -1,6 +1,6 @@
 # 02. События и значения формы
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/02-typed-form-events) · [Код для LMS](LMS.md)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/02-typed-form-events) · [Код для LMS](LMS.md) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/2f25f2153f501d880f3dfd716377463280e3f884)
 
 ChangeEvent<HTMLInputElement> типизирует чтение currentTarget.name/value, FormEvent<HTMLFormElement> — submit с preventDefault. Draft хранит seats строкой. Пустая строка проверяется до Number: пустой ввод не становится нулём. Только целое число >= 0 и непустое название после trim передаются в onSave. Родитель создаёт новую запись; при ошибке запись и draft сохраняются.
 

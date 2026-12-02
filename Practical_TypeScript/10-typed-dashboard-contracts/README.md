@@ -1,6 +1,6 @@
 # 10. Контракты типизированного dashboard
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/10-typed-dashboard-contracts) · [Код для LMS](LMS.md)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/10-typed-dashboard-contracts) · [Код для LMS](LMS.md) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/1bf1af8d144bcea5ef03b1db4469b128a3ef8b06)
 
 Локальные fixtures читаются как unknown. parseCourses отделяет внешний JSON-контракт от Course[]. Только проверенные строки передаются в Table<Course> и CourseForm. На повреждённом fixture показано контролируемое сообщение с путём; пустой валидный набор даёт empty state. Редактирование создаёт новые записи в локальном словаре edits, исходный JSON не меняется. Переключение fixture сбрасывает выбор и локальные edits. Next.js и сетевого API нет.
 

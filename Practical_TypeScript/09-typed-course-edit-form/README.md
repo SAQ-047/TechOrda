@@ -1,6 +1,6 @@
 # 09. Типизированная форма редактирования
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/09-typed-course-edit-form) · [Код для LMS](LMS.md)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/09-typed-course-edit-form) · [Код для LMS](LMS.md) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/8c1fb926b67d2b28db6fe9c69a4fef32708ef069)
 
 Draft отделён от Course: title/seats хранятся строками; ошибки типизированы по ключам draft. Submit проверяет title.trim() длиной 1–80 и целое seats>=0. Только после проверки onSave получает EditValues с числовыми seats. Неуспех сохраняет введённые строки. Отмена возвращает значения текущей сохранённой записи и очищает ошибки; сетевой отправки нет.
 

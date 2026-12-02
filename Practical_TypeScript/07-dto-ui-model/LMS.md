@@ -1,6 +1,6 @@
 # 07. DTO в модель интерфейса
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/07-dto-ui-model)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/07-dto-ui-model) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/a2dc4544a9a44760f1a1180687e606404a72d5e2)
 
 parseDTO принимает unknown и проверяет внешние course_id/course_title/seats_available. Только после успешной проверки toModel получает CourseDTO. Конвертер возвращает новую модель id/title/seats/available; available вычисляется как seats > 0. Названия внешнего контракта остаются в адаптере, а представление использует модель: изменение wire-формата не требует правок во всех UI-компонентах.
 

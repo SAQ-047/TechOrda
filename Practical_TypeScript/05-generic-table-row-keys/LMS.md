@@ -1,6 +1,6 @@
 # 05. Generic-таблица с ключом строки
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/05-generic-table-row-keys)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/05-generic-table-row-keys) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/ff7fc04a4f3ad66a4c3528ac64cb84b6547a3ea8)
 
 Table<T> получает rows, getRowKey и Column<T> с render(row): ReactNode. Внутри нет обращения к row.id или полям Course: ключ вычисляет вызывающий код. Обе модели используют getRowKey(row) => row.id. Колонки имеют собственные стабильные id. Пустой набор отображает строку «Нет записей».
 
