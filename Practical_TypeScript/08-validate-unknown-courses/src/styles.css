@@ -3,7 +3,7 @@
 body { margin: 0; }
 main { max-width: 850px; margin: 32px auto; padding: 0 20px; }
 h1 { font-size: 1.7rem; } h2 { font-size: 1.2rem; }
-section, article, form { min-width: 0; margin: 16px 0; padding: 16px; border: 1px solid #68707a; border-radius: 5px; }
+section, article, form { overflow-wrap: anywhere; min-width: 0; margin: 16px 0; padding: 16px; border: 1px solid #68707a; border-radius: 5px; }
 label { display: block; margin: 12px 0; }
 input, select, button { max-width: 100%; font: inherit; padding: 8px; }
 button { margin: 4px; cursor: pointer; }

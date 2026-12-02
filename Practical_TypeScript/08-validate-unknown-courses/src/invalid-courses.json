@@ -1,0 +1,4 @@
+[
+  {"id":"broken","title":null,"category":"frontend","seats":"many","version":1},
+  {"id":12,"title":"Неверный id","category":"quality","seats":-1,"version":0}
+]
