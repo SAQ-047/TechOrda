@@ -9,7 +9,7 @@
 Из корня `Advanced_React`:
 
 ```bash
-npm ci
+npm --prefix .. ci
 npm run dev:01
 ```
 
@@ -26,7 +26,7 @@ npm run preview:01
 
 ## Версии
 
-Прямые зависимости всех заданий закреплены без диапазонов в [корневом package.json](../package.json); дерево зависимостей сохранено в [общем package-lock.json](../package-lock.json). Установка выполняется один раз из `Advanced_React`, пакеты хранятся в общем `node_modules`. Внутри папки задания можно выполнять `npm run dev` и `npm run build` после общей установки.
+Прямые зависимости всех заданий закреплены без диапазонов в [корневом package.json](../../package.json); дерево зависимостей сохранено в [общем package-lock.json](../../package-lock.json). Установка выполняется один раз из `Advanced_React`, пакеты хранятся в общем `node_modules`. Внутри папки задания можно выполнять `npm run dev` и `npm run build` после общей установки.
 
 | Инструмент | Версия |
 | --- | --- |

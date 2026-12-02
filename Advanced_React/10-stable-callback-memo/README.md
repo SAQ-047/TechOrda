@@ -19,7 +19,7 @@
 Команды запуска выполняются из папки `Advanced_React`.
 
 ```bash
-npm ci
+npm --prefix .. ci
 npm run dev:10
 ```
 
@@ -36,7 +36,7 @@ npm run preview:10
 
 ## Версии и самопроверка
 
-React и React DOM 19.3.1, Vite 8.3.6, `@vitejs/plugin-react` 6.3.0. Проверено на Node.js 20.20.2, npm 10.9.4 и Brave 158.1.100.58. [Версии зависимостей](../package.json) · [Lockfile](../package-lock.json)
+React и React DOM 19.3.1, Vite 8.3.6, `@vitejs/plugin-react` 6.3.0. Проверено на Node.js 20.20.2, npm 10.9.4 и Brave 158.1.100.58. [Версии зависимостей](../../package.json) · [Lockfile](../../package-lock.json)
 
 `npm ci` и сборка всех десяти заданий прошли. В браузере проверены dev с `StrictMode` и production. На каждой панели отображается число запусков `useEffect` после коммита, записанное через ref. Начальное значение равно 2 в dev из-за дополнительного запуска эффекта в `StrictMode` и 1 в production.
 

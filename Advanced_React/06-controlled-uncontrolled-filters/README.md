@@ -9,7 +9,7 @@
 Из `Advanced_React`:
 
 ```bash
-npm ci
+npm --prefix .. ci
 npm run dev:06
 ```
 
@@ -47,7 +47,7 @@ Preview: `http://127.0.0.1:4178/`. `npm run build` из `Advanced_React` соб�
 
 ## Версии и самопроверка
 
-React / React DOM 19.3.1, Vite 8.3.6, @vitejs/plugin-react 6.3.0. Проверка на Node.js 20.20.2 и npm 10.9.4. Версии и дерево зависимостей закреплены в общих [package.json](../package.json) и [package-lock.json](../package-lock.json).
+React / React DOM 19.3.1, Vite 8.3.6, @vitejs/plugin-react 6.3.0. Проверка на Node.js 20.20.2 и npm 10.9.4. Версии и дерево зависимостей закреплены в общих [package.json](../../package.json) и [package-lock.json](../../package-lock.json).
 
 Проверено 9 ноября 2026 года: `npm ci` и сборка всех шести workspaces прошли. Сценарии в Brave проверены через Playwright Core.
 

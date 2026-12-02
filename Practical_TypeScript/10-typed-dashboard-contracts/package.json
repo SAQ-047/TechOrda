@@ -1,0 +1,12 @@
+{
+  "name": "techorda-ts-10-typed-dashboard-contracts",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5210 --strictPort",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4210 --strictPort"
+  }
+}

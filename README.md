@@ -2,11 +2,12 @@
 
 Учебные работы по курсам TechOrda. Проверяемые шаги сохраняются отдельными коммитами.
 
+- [Практический TypeScript](Practical_TypeScript/README.md) — типы, формы, generics и проверка внешних данных.
 - [Продвинутый React](Advanced_React/README.md) — отдельные приложения заданий с общими зависимостями npm workspaces.
 
 ```bash
-cd Advanced_React
 npm ci
+cd Advanced_React
 npm run dev:01
 ```
 
@@ -26,3 +27,7 @@ npm run dev:01
 - [10. Стабильный callback и memo](https://github.com/SAQ-047/TechOrda/tree/main/Advanced_React/10-stable-callback-memo)
 - [11. Custom hook избранных курсов](https://github.com/SAQ-047/TechOrda/tree/main/Advanced_React/11-use-favorites)
 - [12. Review состояния небольшого dashboard](https://github.com/SAQ-047/TechOrda/tree/main/Advanced_React/12-dashboard-state-review)
+
+## Общие зависимости
+
+Один `node_modules` и `package-lock.json` находятся в корне `TechOrda`. Установка: `npm ci` из корня или `npm --prefix .. ci` из папки курса. Команды `npm run dev:NN` выполняются из соответствующего курса. `npm run build` в корне собирает все задания обоих курсов; `npm run typecheck` проверяет TypeScript.

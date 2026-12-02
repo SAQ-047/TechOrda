@@ -1,0 +1,31 @@
+{
+  "name": "techorda-coursework",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@10.9.4",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "workspaces": [
+    "Advanced_React/[0-9][0-9]-*",
+    "Practical_TypeScript/[0-9][0-9]-*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "build:react": "npm run build --workspace=Advanced_React",
+    "build:typescript": "npm run build --workspace=Practical_TypeScript",
+    "typecheck": "npm run typecheck --workspace=Practical_TypeScript"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.3.0",
+    "vite": "8.3.6",
+    "typescript": "7.0.2",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0"
+  }
+}

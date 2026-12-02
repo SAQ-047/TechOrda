@@ -13,7 +13,7 @@
 Из папки `Advanced_React`:
 
 ```bash
-npm ci
+npm --prefix .. ci
 npm run dev:07
 ```
 
@@ -30,7 +30,7 @@ npm run preview:07
 
 ## Версии и самопроверка
 
-React и React DOM 19.3.1, Vite 8.3.6, `@vitejs/plugin-react` 6.3.0. Проверено на Node.js 20.20.2 и npm 10.9.4. Версии закреплены в [package.json](../package.json) и [package-lock.json](../package-lock.json).
+React и React DOM 19.3.1, Vite 8.3.6, `@vitejs/plugin-react` 6.3.0. Проверено на Node.js 20.20.2 и npm 10.9.4. Версии закреплены в [package.json](../../package.json) и [package-lock.json](../../package-lock.json).
 
 `npm ci` и сборка всех семи заданий прошли. В dev и после сборки в Brave проверены следующие сценарии:
 

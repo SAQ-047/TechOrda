@@ -11,7 +11,7 @@
 Из папки `Advanced_React`:
 
 ```bash
-npm ci
+npm --prefix .. ci
 npm run dev:09
 ```
 
@@ -28,7 +28,7 @@ npm run preview:09
 
 ## Среда и замеры
 
-EndeavourOS, Linux x86-64, Intel Core i3-7100 3,90 ГГц, Brave 158.1.100.58 в headless-режиме (Chromium 158.0.8127.42). Node.js 20.20.2, npm 10.9.4, React и React DOM 19.3.1, Vite 8.3.6, `@vitejs/plugin-react` 6.3.0. [Версии зависимостей](../package.json) · [Lockfile](../package-lock.json)
+EndeavourOS, Linux x86-64, Intel Core i3-7100 3,90 ГГц, Brave 158.1.100.58 в headless-режиме (Chromium 158.0.8127.42). Node.js 20.20.2, npm 10.9.4, React и React DOM 19.3.1, Vite 8.3.6, `@vitejs/plugin-react` 6.3.0. [Версии зависимостей](../../package.json) · [Lockfile](../../package-lock.json)
 
 Замеры сделаны в production-сборке через Playwright и `performance.now()` вокруг вызова `toSorted` для каталога. Метрика охватывает создание копии и сортировку. После 10 пробных нажатий счётчика и 10 смен направления выполнено по 40 измеряемых действий каждого вида. Направление менялось попеременно.
 

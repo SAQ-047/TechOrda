@@ -11,7 +11,7 @@
 Из папки `Advanced_React`:
 
 ```bash
-npm ci
+npm --prefix .. ci
 npm run dev:08
 ```
 
@@ -28,7 +28,7 @@ npm run preview:08
 
 ## Версии и самопроверка
 
-React и React DOM 19.3.1, Vite 8.3.6, `@vitejs/plugin-react` 6.3.0. Проверено на Node.js 20.20.2 и npm 10.9.4. [Версии зависимостей](../package.json) · [Lockfile](../package-lock.json)
+React и React DOM 19.3.1, Vite 8.3.6, `@vitejs/plugin-react` 6.3.0. Проверено на Node.js 20.20.2 и npm 10.9.4. [Версии зависимостей](../../package.json) · [Lockfile](../../package-lock.json)
 
 `npm ci` и сборка всех восьми заданий прошли. В Brave в dev и preview проверен счётчик после каждого изменения поиска или категории, а также после сброса.
 

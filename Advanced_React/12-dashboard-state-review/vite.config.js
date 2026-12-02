@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  cacheDir: '../node_modules/.vite/12-dashboard-state-review',
+  cacheDir: '../../node_modules/.vite/Advanced_React/12-dashboard-state-review',
   base: './',
 });

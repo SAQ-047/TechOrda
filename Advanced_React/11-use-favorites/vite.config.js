@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  cacheDir: '../node_modules/.vite/11-use-favorites',
+  cacheDir: '../../node_modules/.vite/Advanced_React/11-use-favorites',
   base: './',
 });

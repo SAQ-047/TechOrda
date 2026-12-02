@@ -9,7 +9,7 @@
 Из `Advanced_React`, с общими зависимостями всех заданий:
 
 ```bash
-npm ci
+npm --prefix .. ci
 npm run dev:04
 ```
 
@@ -50,7 +50,7 @@ React может уступать выполнение между компоне
 
 ## Версии и самопроверка
 
-React / React DOM 19.3.1, Vite 8.3.6, @vitejs/plugin-react 6.3.0. Проверка на Node.js 20.20.2 и npm 10.9.4. Версии закреплены в общем [package.json](../package.json), дерево зависимостей — в [package-lock.json](../package-lock.json).
+React / React DOM 19.3.1, Vite 8.3.6, @vitejs/plugin-react 6.3.0. Проверка на Node.js 20.20.2 и npm 10.9.4. Версии закреплены в общем [package.json](../../package.json), дерево зависимостей — в [package-lock.json](../../package-lock.json).
 
 Проверено 9 ноября 2026 года: `npm ci` и сборка всех четырёх workspaces прошли. Браузерная проверка выполнялась через Playwright Core и установленный Brave в dev + StrictMode и production. Для наблюдения промежуточных состояний использовалось одинаковое замедление CPU ×6.
 

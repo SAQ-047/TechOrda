@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  cacheDir: '../node_modules/.vite/07-course-catalog-container',
+  cacheDir: '../../node_modules/.vite/Advanced_React/07-course-catalog-container',
   base: './',
 });

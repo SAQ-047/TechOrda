@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  cacheDir: '../node_modules/.vite/08-lifted-course-filters',
+  cacheDir: '../../node_modules/.vite/Advanced_React/08-lifted-course-filters',
   base: './',
 });

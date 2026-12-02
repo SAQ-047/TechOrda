@@ -3,46 +3,31 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "engines": {
-    "node": "^20.19.0 || >=22.12.0"
-  },
-  "packageManager": "npm@10.9.4",
-  "workspaces": [
-    "[0-9][0-9]-*"
-  ],
   "scripts": {
-    "dev:01": "npm run dev --workspace=01-render-commit-counter",
-    "dev:02": "npm run dev --workspace=02-pure-render-course-selection",
-    "dev:03": "npm run dev --workspace=03-use-transition-input-priority",
-    "dev:04": "npm run dev --workspace=04-use-deferred-value-stale-results",
-    "dev:05": "npm run dev --workspace=05-course-card-composition",
-    "dev:06": "npm run dev --workspace=06-controlled-uncontrolled-filters",
-    "dev:07": "npm run dev --workspace=07-course-catalog-container",
-    "dev:08": "npm run dev --workspace=08-lifted-course-filters",
-    "dev:09": "npm run dev --workspace=09-use-memo-sort",
-    "dev:10": "npm run dev --workspace=10-stable-callback-memo",
-    "dev:11": "npm run dev --workspace=11-use-favorites",
-    "dev:12": "npm run dev --workspace=12-dashboard-state-review",
-    "build": "npm run build --workspaces",
-    "preview:01": "npm run preview --workspace=01-render-commit-counter",
-    "preview:02": "npm run preview --workspace=02-pure-render-course-selection",
-    "preview:03": "npm run preview --workspace=03-use-transition-input-priority",
-    "preview:04": "npm run preview --workspace=04-use-deferred-value-stale-results",
-    "preview:05": "npm run preview --workspace=05-course-card-composition",
-    "preview:06": "npm run preview --workspace=06-controlled-uncontrolled-filters",
-    "preview:07": "npm run preview --workspace=07-course-catalog-container",
-    "preview:08": "npm run preview --workspace=08-lifted-course-filters",
-    "preview:09": "npm run preview --workspace=09-use-memo-sort",
-    "preview:10": "npm run preview --workspace=10-stable-callback-memo",
-    "preview:11": "npm run preview --workspace=11-use-favorites",
-    "preview:12": "npm run preview --workspace=12-dashboard-state-review"
-  },
-  "dependencies": {
-    "react": "19.3.1",
-    "react-dom": "19.3.1"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "6.3.0",
-    "vite": "8.3.6"
+    "dev:01": "npm --prefix .. run dev --workspace=Advanced_React/01-render-commit-counter",
+    "dev:02": "npm --prefix .. run dev --workspace=Advanced_React/02-pure-render-course-selection",
+    "dev:03": "npm --prefix .. run dev --workspace=Advanced_React/03-use-transition-input-priority",
+    "dev:04": "npm --prefix .. run dev --workspace=Advanced_React/04-use-deferred-value-stale-results",
+    "dev:05": "npm --prefix .. run dev --workspace=Advanced_React/05-course-card-composition",
+    "dev:06": "npm --prefix .. run dev --workspace=Advanced_React/06-controlled-uncontrolled-filters",
+    "dev:07": "npm --prefix .. run dev --workspace=Advanced_React/07-course-catalog-container",
+    "dev:08": "npm --prefix .. run dev --workspace=Advanced_React/08-lifted-course-filters",
+    "dev:09": "npm --prefix .. run dev --workspace=Advanced_React/09-use-memo-sort",
+    "dev:10": "npm --prefix .. run dev --workspace=Advanced_React/10-stable-callback-memo",
+    "dev:11": "npm --prefix .. run dev --workspace=Advanced_React/11-use-favorites",
+    "dev:12": "npm --prefix .. run dev --workspace=Advanced_React/12-dashboard-state-review",
+    "build": "npm --prefix .. run build:react",
+    "preview:01": "npm --prefix .. run preview --workspace=Advanced_React/01-render-commit-counter",
+    "preview:02": "npm --prefix .. run preview --workspace=Advanced_React/02-pure-render-course-selection",
+    "preview:03": "npm --prefix .. run preview --workspace=Advanced_React/03-use-transition-input-priority",
+    "preview:04": "npm --prefix .. run preview --workspace=Advanced_React/04-use-deferred-value-stale-results",
+    "preview:05": "npm --prefix .. run preview --workspace=Advanced_React/05-course-card-composition",
+    "preview:06": "npm --prefix .. run preview --workspace=Advanced_React/06-controlled-uncontrolled-filters",
+    "preview:07": "npm --prefix .. run preview --workspace=Advanced_React/07-course-catalog-container",
+    "preview:08": "npm --prefix .. run preview --workspace=Advanced_React/08-lifted-course-filters",
+    "preview:09": "npm --prefix .. run preview --workspace=Advanced_React/09-use-memo-sort",
+    "preview:10": "npm --prefix .. run preview --workspace=Advanced_React/10-stable-callback-memo",
+    "preview:11": "npm --prefix .. run preview --workspace=Advanced_React/11-use-favorites",
+    "preview:12": "npm --prefix .. run preview --workspace=Advanced_React/12-dashboard-state-review"
   }
 }

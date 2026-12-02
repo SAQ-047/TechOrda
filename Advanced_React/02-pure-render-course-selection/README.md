@@ -9,7 +9,7 @@
 Из корня `Advanced_React`:
 
 ```bash
-npm ci
+npm --prefix .. ci
 npm run dev:02
 ```
 
@@ -58,7 +58,7 @@ Effect выполнится после начального commit карточ�
 | Node.js при проверке | 20.20.2 |
 | npm при проверке | 10.9.4 |
 
-Общие зависимости всех заданий закреплены без диапазонов в [корневом package.json](../package.json); дерево сохранено в [общем package-lock.json](../package-lock.json). Установка выполняется один раз из `Advanced_React`, пакеты хранятся в общем `node_modules`. Внутри папки задания можно выполнять `npm run dev` и `npm run build` после общей установки. Требование Vite к Node.js: `^20.19.0 || >=22.12.0`. Для установки с указанным npm выполните `npm exec --yes --package=npm@10.9.4 -- npm ci` из корня `Advanced_React`.
+Общие зависимости всех заданий закреплены без диапазонов в [корневом package.json](../../package.json); дерево сохранено в [общем package-lock.json](../../package-lock.json). Установка выполняется один раз из `Advanced_React`, пакеты хранятся в общем `node_modules`. Внутри папки задания можно выполнять `npm run dev` и `npm run build` после общей установки. Требование Vite к Node.js: `^20.19.0 || >=22.12.0`. Для установки с указанным npm выполните `npm exec --yes --package=npm@10.9.4 -- npm ci` из корня `Advanced_React`.
 
 ## Ручная самопроверка
 

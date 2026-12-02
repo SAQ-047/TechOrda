@@ -9,7 +9,7 @@
 Из `Advanced_React`, с общими зависимостями всех заданий:
 
 ```bash
-npm ci
+npm --prefix .. ci
 npm run dev:03
 ```
 
@@ -55,7 +55,7 @@ Transition меняет приоритет работы, но не уменьш�
 
 ## Версии и самопроверка
 
-React / React DOM 19.3.1, Vite 8.3.6, @vitejs/plugin-react 6.3.0. Проверка на Node.js 20.20.2 и npm 10.9.4. Версии закреплены в общем [package.json](../package.json), дерево зависимостей — в [package-lock.json](../package-lock.json).
+React / React DOM 19.3.1, Vite 8.3.6, @vitejs/plugin-react 6.3.0. Проверка на Node.js 20.20.2 и npm 10.9.4. Версии закреплены в общем [package.json](../../package.json), дерево зависимостей — в [package-lock.json](../../package-lock.json).
 
 Команды `npm ci` и `npm run build` прошли. Сценарии в Brave проверены через Playwright Core.
 
