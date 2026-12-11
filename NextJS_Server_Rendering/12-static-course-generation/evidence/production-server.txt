@@ -1,0 +1,137 @@
+▲ Next.js 16.5.1
+- Local:         http://127.0.0.1:5312
+- Network:       http://127.0.0.1:5312
+✓ Ready in 126ms
+✓ Running next.config.ts took 31ms
+use-cache: initializing cache handlers
+use-cache: setting "default" cache handler from default
+use-cache: setting "remote" cache handler from default
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+FileSystemCache: get /route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/564dc60fadab65ab126ff7c84f805cba6c0e9b1c2ca78b048c1eb15ee49cb809/$/catalog/react APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/41da0ef926a63354a29f601d8e8d0a5951196c45ebcd28b7d4708fb7f56f3bf1/$/_not-found APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/564dc60fadab65ab126ff7c84f805cba6c0e9b1c2ca78b048c1eb15ee49cb809/$/catalog/react APP_PAGE true
+▲ Next.js 16.5.1
+- Local:         http://127.0.0.1:5312
+- Network:       http://127.0.0.1:5312
+✓ Ready in 123ms
+✓ Running next.config.ts took 31ms
+use-cache: initializing cache handlers
+use-cache: setting "default" cache handler from default
+use-cache: setting "remote" cache handler from default
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+FileSystemCache: get /route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/564dc60fadab65ab126ff7c84f805cba6c0e9b1c2ca78b048c1eb15ee49cb809/$/catalog/react APP_PAGE false
+▲ Next.js 16.5.1
+- Local:         http://127.0.0.1:5312
+- Network:       http://127.0.0.1:5312
+✓ Ready in 127ms
+✓ Running next.config.ts took 31ms
+use-cache: initializing cache handlers
+use-cache: setting "default" cache handler from default
+use-cache: setting "remote" cache handler from default
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+FileSystemCache: get /route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/564dc60fadab65ab126ff7c84f805cba6c0e9b1c2ca78b048c1eb15ee49cb809/$/catalog/react APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/ddba07d0296c4e3085699f6cc27a6a89ea426fb04b87d74ac8c97ee590269eca/$/catalog APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about APP_PAGE true
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/ddba07d0296c4e3085699f6cc27a6a89ea426fb04b87d74ac8c97ee590269eca/$/catalog APP_PAGE true
