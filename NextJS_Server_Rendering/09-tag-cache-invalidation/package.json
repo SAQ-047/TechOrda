@@ -1,0 +1,13 @@
+{
+  "name": "techorda-next-09-tag-cache-invalidation",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 5309",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 5309",
+    "typecheck": "next typegen && tsc --noEmit",
+    "invalidate": "node scripts/invalidate.mjs"
+  }
+}

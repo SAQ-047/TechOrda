@@ -1,0 +1,12 @@
+{
+  "name": "techorda-next-08-explicit-fetch-cache",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 5308",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 5308",
+    "typecheck": "next typegen && tsc --noEmit"
+  }
+}

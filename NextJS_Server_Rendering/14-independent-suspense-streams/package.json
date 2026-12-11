@@ -1,0 +1,12 @@
+{
+  "name": "techorda-next-14-independent-suspense-streams",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 5314",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 5314",
+    "typecheck": "next typegen && tsc --noEmit"
+  }
+}

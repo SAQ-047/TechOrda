@@ -1,0 +1,12 @@
+{
+  "name": "techorda-next-13-incremental-static-regeneration",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 5313",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 5313",
+    "typecheck": "next typegen && tsc --noEmit"
+  }
+}

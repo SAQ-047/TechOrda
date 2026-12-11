@@ -1,0 +1,12 @@
+{
+  "name": "techorda-next-10-hydration-clock",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 5310",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 5310",
+    "typecheck": "next typegen && tsc --noEmit"
+  }
+}

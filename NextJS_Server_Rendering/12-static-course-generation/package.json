@@ -1,0 +1,12 @@
+{
+  "name": "techorda-next-12-static-course-generation",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 5312",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 5312",
+    "typecheck": "next typegen && tsc --noEmit"
+  }
+}

@@ -6,8 +6,8 @@
   "scripts": {
     "setup": "npm --prefix .. ci",
     "stand": "npm --prefix .. run start --workspace=mentory-middle-homework-stand",
-    "build": "npm --prefix .. run build --workspace=techorda-next-01-app-router-layouts --workspace=techorda-next-02-dynamic-course-route-states --workspace=techorda-next-03-query-filters-safe-redirect --workspace=techorda-next-04-course-metadata --workspace=techorda-next-05-server-client-boundary --workspace=techorda-next-06-server-course-fetch --workspace=techorda-next-07-parallel-server-requests",
-    "typecheck": "npm --prefix .. run typecheck --workspace=techorda-next-01-app-router-layouts --workspace=techorda-next-02-dynamic-course-route-states --workspace=techorda-next-03-query-filters-safe-redirect --workspace=techorda-next-04-course-metadata --workspace=techorda-next-05-server-client-boundary --workspace=techorda-next-06-server-course-fetch --workspace=techorda-next-07-parallel-server-requests",
+    "build": "npm --prefix .. run build --workspace=techorda-next-01-app-router-layouts --workspace=techorda-next-02-dynamic-course-route-states --workspace=techorda-next-03-query-filters-safe-redirect --workspace=techorda-next-04-course-metadata --workspace=techorda-next-05-server-client-boundary --workspace=techorda-next-06-server-course-fetch --workspace=techorda-next-07-parallel-server-requests --workspace=techorda-next-08-explicit-fetch-cache --workspace=techorda-next-09-tag-cache-invalidation --workspace=techorda-next-10-hydration-clock --workspace=techorda-next-11-dynamic-live-catalog --workspace=techorda-next-12-static-course-generation --workspace=techorda-next-13-incremental-static-regeneration --workspace=techorda-next-14-independent-suspense-streams --workspace=techorda-next-15-rendering-strategy-map",
+    "typecheck": "npm --prefix .. run typecheck --workspace=techorda-next-01-app-router-layouts --workspace=techorda-next-02-dynamic-course-route-states --workspace=techorda-next-03-query-filters-safe-redirect --workspace=techorda-next-04-course-metadata --workspace=techorda-next-05-server-client-boundary --workspace=techorda-next-06-server-course-fetch --workspace=techorda-next-07-parallel-server-requests --workspace=techorda-next-08-explicit-fetch-cache --workspace=techorda-next-09-tag-cache-invalidation --workspace=techorda-next-10-hydration-clock --workspace=techorda-next-11-dynamic-live-catalog --workspace=techorda-next-12-static-course-generation --workspace=techorda-next-13-incremental-static-regeneration --workspace=techorda-next-14-independent-suspense-streams --workspace=techorda-next-15-rendering-strategy-map",
     "dev:01": "npm --prefix .. run dev --workspace=techorda-next-01-app-router-layouts",
     "start:01": "npm --prefix .. run start --workspace=techorda-next-01-app-router-layouts",
     "dev:02": "npm --prefix .. run dev --workspace=techorda-next-02-dynamic-course-route-states",
@@ -21,6 +21,22 @@
     "dev:06": "npm --prefix .. run dev --workspace=techorda-next-06-server-course-fetch",
     "start:06": "npm --prefix .. run start --workspace=techorda-next-06-server-course-fetch",
     "dev:07": "npm --prefix .. run dev --workspace=techorda-next-07-parallel-server-requests",
-    "start:07": "npm --prefix .. run start --workspace=techorda-next-07-parallel-server-requests"
+    "start:07": "npm --prefix .. run start --workspace=techorda-next-07-parallel-server-requests",
+    "dev:08": "npm --prefix .. run dev --workspace=techorda-next-08-explicit-fetch-cache",
+    "start:08": "npm --prefix .. run start --workspace=techorda-next-08-explicit-fetch-cache",
+    "dev:09": "npm --prefix .. run dev --workspace=techorda-next-09-tag-cache-invalidation",
+    "start:09": "npm --prefix .. run start --workspace=techorda-next-09-tag-cache-invalidation",
+    "dev:10": "npm --prefix .. run dev --workspace=techorda-next-10-hydration-clock",
+    "start:10": "npm --prefix .. run start --workspace=techorda-next-10-hydration-clock",
+    "dev:11": "npm --prefix .. run dev --workspace=techorda-next-11-dynamic-live-catalog",
+    "start:11": "npm --prefix .. run start --workspace=techorda-next-11-dynamic-live-catalog",
+    "dev:12": "npm --prefix .. run dev --workspace=techorda-next-12-static-course-generation",
+    "start:12": "npm --prefix .. run start --workspace=techorda-next-12-static-course-generation",
+    "dev:13": "npm --prefix .. run dev --workspace=techorda-next-13-incremental-static-regeneration",
+    "start:13": "npm --prefix .. run start --workspace=techorda-next-13-incremental-static-regeneration",
+    "dev:14": "npm --prefix .. run dev --workspace=techorda-next-14-independent-suspense-streams",
+    "start:14": "npm --prefix .. run start --workspace=techorda-next-14-independent-suspense-streams",
+    "dev:15": "npm --prefix .. run dev --workspace=techorda-next-15-rendering-strategy-map",
+    "start:15": "npm --prefix .. run start --workspace=techorda-next-15-rendering-strategy-map"
   }
 }
