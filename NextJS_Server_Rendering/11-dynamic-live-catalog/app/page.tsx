@@ -1,3 +1,2 @@
-export default function Page() {
-  return <main><h1>Динамический live-каталог</h1><p>TechOrda · Next.js</p></main>;
-}
+import { redirect } from 'next/navigation';
+export default function Home() { redirect('/live-catalog'); }
