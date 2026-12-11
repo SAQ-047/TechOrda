@@ -1,0 +1,14 @@
+{
+  "name": "techorda-next-02-dynamic-course-route-states",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 5302",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 5302",
+    "typecheck": "next typegen && tsc --noEmit",
+    "error:on": "node scripts/set-error.mjs on",
+    "error:off": "node scripts/set-error.mjs off"
+  }
+}

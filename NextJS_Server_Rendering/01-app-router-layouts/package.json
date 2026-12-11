@@ -1,0 +1,12 @@
+{
+  "name": "techorda-next-01-app-router-layouts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 5301",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 5301",
+    "typecheck": "next typegen && tsc --noEmit"
+  }
+}

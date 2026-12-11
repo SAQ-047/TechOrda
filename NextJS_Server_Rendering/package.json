@@ -1,0 +1,26 @@
+{
+  "name": "techorda-next-server-rendering",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "setup": "npm --prefix .. ci",
+    "stand": "npm --prefix .. run start --workspace=mentory-middle-homework-stand",
+    "build": "npm --prefix .. run build --workspace=techorda-next-01-app-router-layouts --workspace=techorda-next-02-dynamic-course-route-states --workspace=techorda-next-03-query-filters-safe-redirect --workspace=techorda-next-04-course-metadata --workspace=techorda-next-05-server-client-boundary --workspace=techorda-next-06-server-course-fetch --workspace=techorda-next-07-parallel-server-requests",
+    "typecheck": "npm --prefix .. run typecheck --workspace=techorda-next-01-app-router-layouts --workspace=techorda-next-02-dynamic-course-route-states --workspace=techorda-next-03-query-filters-safe-redirect --workspace=techorda-next-04-course-metadata --workspace=techorda-next-05-server-client-boundary --workspace=techorda-next-06-server-course-fetch --workspace=techorda-next-07-parallel-server-requests",
+    "dev:01": "npm --prefix .. run dev --workspace=techorda-next-01-app-router-layouts",
+    "start:01": "npm --prefix .. run start --workspace=techorda-next-01-app-router-layouts",
+    "dev:02": "npm --prefix .. run dev --workspace=techorda-next-02-dynamic-course-route-states",
+    "start:02": "npm --prefix .. run start --workspace=techorda-next-02-dynamic-course-route-states",
+    "dev:03": "npm --prefix .. run dev --workspace=techorda-next-03-query-filters-safe-redirect",
+    "start:03": "npm --prefix .. run start --workspace=techorda-next-03-query-filters-safe-redirect",
+    "dev:04": "npm --prefix .. run dev --workspace=techorda-next-04-course-metadata",
+    "start:04": "npm --prefix .. run start --workspace=techorda-next-04-course-metadata",
+    "dev:05": "npm --prefix .. run dev --workspace=techorda-next-05-server-client-boundary",
+    "start:05": "npm --prefix .. run start --workspace=techorda-next-05-server-client-boundary",
+    "dev:06": "npm --prefix .. run dev --workspace=techorda-next-06-server-course-fetch",
+    "start:06": "npm --prefix .. run start --workspace=techorda-next-06-server-course-fetch",
+    "dev:07": "npm --prefix .. run dev --workspace=techorda-next-07-parallel-server-requests",
+    "start:07": "npm --prefix .. run start --workspace=techorda-next-07-parallel-server-requests"
+  }
+}
