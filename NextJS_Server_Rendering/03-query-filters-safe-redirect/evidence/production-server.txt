@@ -1,0 +1,10 @@
+▲ Next.js 16.5.1
+- Local:         http://127.0.0.1:5303
+- Network:       http://127.0.0.1:5303
+✓ Ready in 267ms
+✓ Running next.config.ts took 100ms
+⨯ Error: Artificial course loader failure
+    at /home/cj/Projects/TechOrda/NextJS_Server_Rendering/03-query-filters-safe-redirect/.next/server/chunks/ssr/[root-of-the-server]__16phhgl54pm3o._.js:1:358
+    at async /home/cj/Projects/TechOrda/NextJS_Server_Rendering/03-query-filters-safe-redirect/.next/server/chunks/ssr/[root-of-the-server]__16phhgl54pm3o._.js:1:211 {
+  digest: '2763081773'
+}

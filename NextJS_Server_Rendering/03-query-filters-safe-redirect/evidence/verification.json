@@ -1,0 +1,17 @@
+{
+  "task": 3,
+  "folder": "03-query-filters-safe-redirect",
+  "mode": "next build + next start",
+  "status": "PASS",
+  "directAndClientNavigation": true,
+  "singleSharedHeader": true,
+  "mobileWidth320": true,
+  "browserBackendRequests": 0,
+  "hydrationErrors": 0,
+  "routeStatesAndRetry": true,
+  "filterAndRedirect": {
+    "maliciousRedirectCases": 11,
+    "allowedRedirectCases": 2,
+    "duplicateReturnToRejected": true
+  }
+}
