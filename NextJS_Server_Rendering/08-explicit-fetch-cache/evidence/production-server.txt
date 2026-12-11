@@ -1,0 +1,120 @@
+▲ Next.js 16.5.1
+- Local:         http://127.0.0.1:5308
+- Network:       http://127.0.0.1:5308
+✓ Ready in 133ms
+✓ Running next.config.ts took 33ms
+use-cache: initializing cache handlers
+use-cache: setting "default" cache handler from default
+use-cache: setting "remote" cache handler from default
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+FileSystemCache: get /route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+IncrementalCache: lock get bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400 false
+IncrementalCache: successfully locked bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400
+IncrementalCache: rdc:no-resume-data
+FileSystemCache: get bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400 [] FETCH false
+FileSystemCache: set bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400
+pending revalidates promise finished for: /cached-catalog
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+IncrementalCache: lock get bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400 false
+IncrementalCache: successfully locked bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400
+IncrementalCache: rdc:no-resume-data
+FileSystemCache: get bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400 [] FETCH true
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+IncrementalCache: lock get bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400 false
+IncrementalCache: successfully locked bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400
+IncrementalCache: rdc:no-resume-data
+FileSystemCache: get bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400 [] FETCH true
+FileSystemCache: set bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400
+pending revalidates promise finished for: /cached-catalog
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+IncrementalCache: lock get bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400 false
+IncrementalCache: successfully locked bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400
+IncrementalCache: rdc:no-resume-data
+FileSystemCache: get bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400 [] FETCH true
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about APP_PAGE true
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
