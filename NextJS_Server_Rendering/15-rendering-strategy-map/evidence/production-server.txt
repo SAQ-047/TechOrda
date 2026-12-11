@@ -1,0 +1,151 @@
+▲ Next.js 16.5.1
+- Local:         http://127.0.0.1:5315
+- Network:       http://127.0.0.1:5315
+✓ Ready in 129ms
+✓ Running next.config.ts took 33ms
+use-cache: initializing cache handlers
+use-cache: setting "default" cache handler from default
+use-cache: setting "remote" cache handler from default
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+FileSystemCache: get /route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/ddba07d0296c4e3085699f6cc27a6a89ea426fb04b87d74ac8c97ee590269eca/$/catalog APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/6ae2ef5272139d73a4b8a4e81f368e77ecbb24fde4042b0cb849681761cd4da6/$/reference APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/6ae2ef5272139d73a4b8a4e81f368e77ecbb24fde4042b0cb849681761cd4da6/$/reference APP_PAGE true
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/ddba07d0296c4e3085699f6cc27a6a89ea426fb04b87d74ac8c97ee590269eca/$/catalog APP_PAGE true
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/ddba07d0296c4e3085699f6cc27a6a89ea426fb04b87d74ac8c97ee590269eca/$/catalog APP_PAGE true
+IncrementalCache: lock get bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400 false
+IncrementalCache: successfully locked bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400
+IncrementalCache: rdc:no-resume-data
+FileSystemCache: get bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400 [] FETCH false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: set bb083006b55ba2f9c0e8ba5cde9535a186d053892fb29c98a2d9c326b392a400
+FileSystemCache: set /route-cache/APP_PAGE/ddba07d0296c4e3085699f6cc27a6a89ea426fb04b87d74ac8c97ee590269eca/$/catalog
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/ddba07d0296c4e3085699f6cc27a6a89ea426fb04b87d74ac8c97ee590269eca/$/catalog APP_PAGE true
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/6ae2ef5272139d73a4b8a4e81f368e77ecbb24fde4042b0cb849681761cd4da6/$/reference APP_PAGE true
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/c6377dd9ce6a1c2cd100eb4344e843eb4639b9ed26f84643f77680e9eb454c4b/$/index APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about APP_PAGE true
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/c6377dd9ce6a1c2cd100eb4344e843eb4639b9ed26f84643f77680e9eb454c4b/$/index APP_PAGE true

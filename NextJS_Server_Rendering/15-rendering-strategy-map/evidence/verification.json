@@ -1,0 +1,135 @@
+{
+  "task": 15,
+  "folder": "15-rendering-strategy-map",
+  "status": "PASS",
+  "mode": "next build + next start",
+  "next": "16.5.1",
+  "cacheComponents": false,
+  "checkedAt": "2026-12-11T10:58:34.882Z",
+  "directAndClientNavigation": true,
+  "singleHeader": true,
+  "mobileWidth320": true,
+  "browserBackendRequests": 0,
+  "normalRouteHydrationErrors": 0,
+  "initialStatic": {
+    "url": "http://127.0.0.1:5315/reference",
+    "status": 200,
+    "title": "React-интерфейсы",
+    "renderedAt": "2026-12-11T10:58:23.446Z",
+    "cache": "HIT",
+    "cacheControl": "s-maxage=31536000",
+    "observedAt": "2026-12-11T10:58:24.038Z"
+  },
+  "initialCached": {
+    "url": "http://127.0.0.1:5315/catalog",
+    "status": 200,
+    "title": "React-интерфейсы",
+    "renderedAt": "2026-12-11T10:58:23.488Z",
+    "cache": "HIT",
+    "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+    "observedAt": "2026-12-11T10:58:24.031Z"
+  },
+  "initialLive": {
+    "url": "http://127.0.0.1:5315/live-catalog",
+    "status": 200,
+    "title": "React-интерфейсы",
+    "renderedAt": "2026-12-11T10:58:24.115Z",
+    "cache": null,
+    "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "observedAt": "2026-12-11T10:58:24.126Z"
+  },
+  "changed": {
+    "id": "react",
+    "title": "React — карта стратегий 15",
+    "category": "frontend",
+    "seats": 12,
+    "version": 2
+  },
+  "freshBackend": {
+    "id": "react",
+    "title": "React — карта стратегий 15",
+    "category": "frontend",
+    "seats": 12,
+    "version": 2
+  },
+  "beforeExpiry": {
+    "static": {
+      "url": "http://127.0.0.1:5315/reference",
+      "status": 200,
+      "title": "React-интерфейсы",
+      "renderedAt": "2026-12-11T10:58:23.446Z",
+      "cache": "HIT",
+      "cacheControl": "s-maxage=31536000",
+      "observedAt": "2026-12-11T10:58:24.134Z"
+    },
+    "cached": {
+      "url": "http://127.0.0.1:5315/catalog",
+      "status": 200,
+      "title": "React-интерфейсы",
+      "renderedAt": "2026-12-11T10:58:23.488Z",
+      "cache": "HIT",
+      "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+      "observedAt": "2026-12-11T10:58:24.137Z"
+    },
+    "live": {
+      "url": "http://127.0.0.1:5315/live-catalog",
+      "status": 200,
+      "title": "React — карта стратегий 15",
+      "renderedAt": "2026-12-11T10:58:24.147Z",
+      "cache": null,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "observedAt": "2026-12-11T10:58:24.151Z"
+    }
+  },
+  "firstAfterExpiry": {
+    "url": "http://127.0.0.1:5315/catalog",
+    "status": 200,
+    "title": "React-интерфейсы",
+    "renderedAt": "2026-12-11T10:58:23.488Z",
+    "cache": "STALE",
+    "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+    "observedAt": "2026-12-11T10:58:34.013Z"
+  },
+  "final": {
+    "url": "http://127.0.0.1:5315/catalog",
+    "status": 200,
+    "title": "React — карта стратегий 15",
+    "renderedAt": "2026-12-11T10:58:34.023Z",
+    "cache": "HIT",
+    "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+    "observedAt": "2026-12-11T10:58:34.283Z"
+  },
+  "polls": [
+    {
+      "url": "http://127.0.0.1:5315/catalog",
+      "status": 200,
+      "title": "React-интерфейсы",
+      "renderedAt": "2026-12-11T10:58:23.488Z",
+      "cache": "STALE",
+      "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+      "observedAt": "2026-12-11T10:58:34.019Z"
+    },
+    {
+      "url": "http://127.0.0.1:5315/catalog",
+      "status": 200,
+      "title": "React — карта стратегий 15",
+      "renderedAt": "2026-12-11T10:58:34.023Z",
+      "cache": "HIT",
+      "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+      "observedAt": "2026-12-11T10:58:34.283Z"
+    }
+  ],
+  "finalStatic": {
+    "url": "http://127.0.0.1:5315/reference",
+    "status": 200,
+    "title": "React-интерфейсы",
+    "renderedAt": "2026-12-11T10:58:23.446Z",
+    "cache": "HIT",
+    "cacheControl": "s-maxage=31536000",
+    "observedAt": "2026-12-11T10:58:34.295Z"
+  },
+  "buildsDuringMutation": 0,
+  "staticSourceIndependentOfBackend": true,
+  "serverConfigurationAbsentFromClientChunks": true,
+  "cleanProductionBuild": true
+}
