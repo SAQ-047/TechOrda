@@ -1,6 +1,6 @@
 # 01. Маршруты и общий layout
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/01-app-router-layouts) · [Код для LMS](LMS.md)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/01-app-router-layouts) · [Код для LMS](LMS.md) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/02d381f13b0e8d6ff240d0b200bef9df198eb8c2)
 
 App Router задаёт /catalog и /about папками app. Один header с Link-навигацией находится в корневом layout. Вложенный app/catalog/layout.tsx добавляет заголовок каталога только внутри /catalog; страницы не копируют header. Данные импортируются из локального courses.json. Корневой URL перенаправляет в /catalog.
 

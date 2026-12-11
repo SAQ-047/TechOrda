@@ -1,6 +1,6 @@
 # 07. Параллельные серверные запросы
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/07-parallel-server-requests)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/07-parallel-server-requests) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/e227aa67fb2bb66439fe0bddd59429470cdb6631)
 
 Один серверный загрузчик сравнивает одинаковые GET /courses?delay=700 и /courses/react?delay=700. В режиме parallel оба вызова создаются до await Promise.all; в sequential второй начинается после await первого. Журнал фиксирует start/end/error с относительным временем и идентификатором запуска, также выводится в server log. Результаты показаны только после успешного завершения обоих источников. Любая ошибка пробрасывается в error boundary всей страницы; ошибка не заменяется пустым успешным массивом. Promise.all не отменяет уже начатый второй запрос при отказе первого.
 

@@ -2,6 +2,7 @@
 
 Учебные работы по курсам TechOrda. Проверяемые шаги сохраняются отдельными коммитами.
 
+- [Next.js, Server Components и стратегии рендеринга](NextJS_Server_Rendering/README.md) — App Router, серверные данные и границы компонентов.
 - [Практический TypeScript](Practical_TypeScript/README.md) — типы, формы, generics и проверка внешних данных.
 - [Продвинутый React](Advanced_React/README.md) — отдельные приложения заданий с общими зависимостями npm workspaces.
 
@@ -12,6 +13,16 @@ npm run dev:01
 ```
 
 Команды остальных заданий, объяснения и материалы для LMS находятся в README соответствующего курса.
+
+## Папки заданий по Next.js
+
+- [01. Маршруты и общий layout](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/01-app-router-layouts)
+- [02. Динамическая карточка и состояния маршрута](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/02-dynamic-course-route-states)
+- [03. Навигация, query и безопасный redirect](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/03-query-filters-safe-redirect)
+- [04. Metadata карточки курса](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/04-course-metadata)
+- [05. Граница Server и Client Components](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/05-server-client-boundary)
+- [06. Загрузка данных в Server Component](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/06-server-course-fetch)
+- [07. Параллельные серверные запросы](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/07-parallel-server-requests)
 
 ## Папки заданий по TypeScript
 
@@ -43,4 +54,6 @@ npm run dev:01
 
 ## Общие зависимости
 
-Один `node_modules` и `package-lock.json` находятся в корне `TechOrda`. Установка: `npm ci` из корня или `npm --prefix .. ci` из папки курса. Команды `npm run dev:NN` выполняются из соответствующего курса. `npm run build` в корне собирает все задания обоих курсов; `npm run typecheck` проверяет TypeScript.
+Один `node_modules` и `package-lock.json` находятся в корне `TechOrda`. Установка: `npm ci` из корня или `npm --prefix .. ci` из папки курса. Команды `npm run dev:NN` выполняются из соответствующего курса. `npm run build` в корне собирает все задания трёх курсов; `npm run typecheck` проверяет TypeScript.
+
+Для Next.js: `npm run build:next` и `npm run typecheck:next` из корня. Dev/production-команды: `npm run dev:NN` / `npm run start:NN` из `NextJS_Server_Rendering`.

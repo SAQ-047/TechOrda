@@ -1,6 +1,6 @@
 # 02. Динамическая карточка и состояния маршрута
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/02-dynamic-course-route-states) · [Код для LMS](LMS.md)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/02-dynamic-course-route-states) · [Код для LMS](LMS.md) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/32a43a6b073f93341f94b7798065bea7a6a72e63)
 
 Карточка /catalog/[id] получает params как Promise и ищет курс по id. Неизвестный id вызывает notFound(), а не успешную пустую карточку. В этом сегменте раздельные loading.tsx, error.tsx и not-found.tsx. Серверный загрузчик ждёт 800 мс. connection() оставляет чтение локального переключателя на время HTTP-запроса, поэтому флаг работает и после production-сборки. Общая навигация остаётся выше boundary.
 

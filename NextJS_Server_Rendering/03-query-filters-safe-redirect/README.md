@@ -1,6 +1,6 @@
 # 03. Навигация, query и безопасный redirect
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/03-query-filters-safe-redirect) · [Код для LMS](LMS.md)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/03-query-filters-safe-redirect) · [Код для LMS](LMS.md) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/332be072f5aaf84455582da3e564d9bf34056391)
 
 Категория читается из await searchParams и проверяется по списку известных значений. Link формирует URL фильтра, а не скрытое локальное состояние. queryWithoutCategory сохраняет остальные параметры, включая повторяющиеся; GET-кнопка сброса не передаёт category. Back возвращает URL и соответствующий список. /courses по умолчанию перенаправляет в /catalog. safeReturnTo допускает локальный путь, отклоняет схемы, //, обратный слеш, управляющие символы, опасные закодированные разделители и повторный переход на /courses; при отказе возвращает /catalog. Повторяющийся returnTo также отклоняется.
 

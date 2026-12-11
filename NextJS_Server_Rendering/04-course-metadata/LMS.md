@@ -1,6 +1,6 @@
 # 04. Metadata карточки курса
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/04-course-metadata)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/04-course-metadata) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/b220c29d27f18cbe53634d0fdc900969141bcc18)
 
 Корневой layout задаёт metadata.title с default и template, а также публичное description. generateMetadata карточки на сервере находит тот же курс по id и возвращает только его публичное название. Неизвестный id вызывает notFound() также на этапе metadata. title относится к вкладке браузера и поисковому представлению; он не создаёт видимый h1. Здесь h1 принадлежит общему заголовку каталога, а название карточки показано в h2. Персональные данные, текст исключения и stack в metadata не передаются.
 

@@ -1,6 +1,6 @@
 # 06. Загрузка данных в Server Component
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/06-server-course-fetch)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/06-server-course-fetch) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/0c81c6cd9b32c97c87dc4c4c30e2ea7bd1149993)
 
 Server Component /catalog ожидает getJson, проверяет response.ok и передаёт JSON как unknown в parseCourses. Проверяются все обязательные поля, категория и целочисленные seats/version; массив принимается только целиком. Единственный адрес источника читается в server-only модуле из COURSE_API_URL, без NEXT_PUBLIC. fetch использует cache: no-store и timeout 4 секунды. Пустой массив даёт empty state; HTTP 500, невалидный JSON-контракт и остановка стенда попадают в error boundary. connection() выполняется до обращения к backend, поэтому build не требует работающего стенда.
 

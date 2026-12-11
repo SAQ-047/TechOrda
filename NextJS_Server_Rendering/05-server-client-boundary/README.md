@@ -1,6 +1,6 @@
 # 05. Граница Server и Client Components
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/05-server-client-boundary) · [Код для LMS](LMS.md)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/05-server-client-boundary) · [Код для LMS](LMS.md) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/1c6193d4323d85a727d814d327f1333f61c69b38)
 
 Layout, страницы, список и CourseCard остаются Server Components. Только FavoriteButton содержит use client и useState: он получает сериализуемые строки id/title и создаёт обработчик на клиенте. Обычный серверный callback через границу не передаётся. Нажатие меняет aria-pressed одной кнопки. Избранное локально для экземпляра компонента и не требует сети или авторизации. error.tsx — отдельная обязательная клиентская граница Next.js, она не превращает layout в Client Component.
 
