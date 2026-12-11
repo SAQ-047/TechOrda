@@ -1,0 +1,30 @@
+
+> techorda-next-09-tag-cache-invalidation@1.0.0 build
+> next build
+
+▲ Next.js 16.5.1 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 35ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.1s
+  Running TypeScript ...
+  Finished TypeScript in 536ms ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/6) ...
+  Generating static pages using 3 workers (1/6)
+  Generating static pages using 3 workers (2/6)
+  Generating static pages using 3 workers (4/6)
+✓ Generating static pages using 3 workers (6/6) in 172ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ƒ /api/invalidate
+└ ƒ /catalog
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand

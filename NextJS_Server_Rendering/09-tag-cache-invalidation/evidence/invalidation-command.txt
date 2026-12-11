@@ -1,0 +1,5 @@
+
+> techorda-next-09-tag-cache-invalidation@1.0.0 invalidate
+> node scripts/invalidate.mjs
+
+200 {"revalidated":"catalog-courses","profile":"max"}
