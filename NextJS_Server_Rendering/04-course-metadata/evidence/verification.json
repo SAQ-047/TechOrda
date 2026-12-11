@@ -1,0 +1,24 @@
+{
+  "task": 4,
+  "folder": "04-course-metadata",
+  "mode": "next build + next start",
+  "status": "PASS",
+  "directAndClientNavigation": true,
+  "singleSharedHeader": true,
+  "mobileWidth320": true,
+  "browserBackendRequests": 0,
+  "hydrationErrors": 0,
+  "routeStatesAndRetry": true,
+  "filterAndRedirect": {
+    "maliciousRedirectCases": 11,
+    "allowedRedirectCases": 2,
+    "duplicateReturnToRejected": true
+  },
+  "metadata": {
+    "titles": [
+      "React-интерфейсы | TechOrda",
+      "Типизация данных | TechOrda"
+    ],
+    "notFoundPreserved": true
+  }
+}
