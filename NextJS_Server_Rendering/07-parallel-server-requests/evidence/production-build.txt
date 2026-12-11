@@ -1,0 +1,29 @@
+
+> techorda-next-07-parallel-server-requests@1.0.0 build
+> next build
+
+▲ Next.js 16.5.1 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 42ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.9s
+  Running TypeScript ...
+  Finished TypeScript in 630ms ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/5) ...
+  Generating static pages using 3 workers (1/5)
+  Generating static pages using 3 workers (2/5)
+  Generating static pages using 3 workers (3/5)
+✓ Generating static pages using 3 workers (5/5) in 313ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+└ ƒ /catalog
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand

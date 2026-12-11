@@ -1,0 +1,124 @@
+{
+  "task": 7,
+  "folder": "07-parallel-server-requests",
+  "mode": "next build + next start",
+  "status": "PASS",
+  "directAndClientNavigation": true,
+  "singleSharedHeader": true,
+  "mobileWidth320": true,
+  "browserBackendRequests": 0,
+  "hydrationErrors": 0,
+  "measurements": [
+    {
+      "round": 1,
+      "strategy": "parallel",
+      "elapsedMs": 715,
+      "events": [
+        {
+          "source": "list",
+          "event": "start",
+          "ms": 0
+        },
+        {
+          "source": "card",
+          "event": "start",
+          "ms": 0
+        },
+        {
+          "source": "list",
+          "event": "end",
+          "ms": 712
+        },
+        {
+          "source": "card",
+          "event": "end",
+          "ms": 715
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "strategy": "sequential",
+      "elapsedMs": 1416,
+      "events": [
+        {
+          "source": "list",
+          "event": "start",
+          "ms": 0
+        },
+        {
+          "source": "list",
+          "event": "end",
+          "ms": 710
+        },
+        {
+          "source": "card",
+          "event": "start",
+          "ms": 710
+        },
+        {
+          "source": "card",
+          "event": "end",
+          "ms": 1416
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "strategy": "parallel",
+      "elapsedMs": 723,
+      "events": [
+        {
+          "source": "list",
+          "event": "start",
+          "ms": 0
+        },
+        {
+          "source": "card",
+          "event": "start",
+          "ms": 1
+        },
+        {
+          "source": "list",
+          "event": "end",
+          "ms": 716
+        },
+        {
+          "source": "card",
+          "event": "end",
+          "ms": 723
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "strategy": "sequential",
+      "elapsedMs": 1417,
+      "events": [
+        {
+          "source": "list",
+          "event": "start",
+          "ms": 0
+        },
+        {
+          "source": "list",
+          "event": "end",
+          "ms": 710
+        },
+        {
+          "source": "card",
+          "event": "start",
+          "ms": 710
+        },
+        {
+          "source": "card",
+          "event": "end",
+          "ms": 1416
+        }
+      ]
+    }
+  ],
+  "wholePageErrorCases": 4,
+  "noPartialSuccess": true,
+  "serverEnvironmentAbsentFromClientChunks": true
+}
