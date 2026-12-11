@@ -1,0 +1,11 @@
+{
+  "task": 1,
+  "folder": "01-app-router-layouts",
+  "mode": "next build + next start",
+  "status": "PASS",
+  "directAndClientNavigation": true,
+  "singleSharedHeader": true,
+  "mobileWidth320": true,
+  "browserBackendRequests": 0,
+  "hydrationErrors": 0
+}
