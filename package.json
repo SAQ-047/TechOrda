@@ -18,8 +18,8 @@
     "build:react": "npm run build --workspace=Advanced_React",
     "build:typescript": "npm run build --workspace=Practical_TypeScript",
     "typecheck": "npm run typecheck --workspace=Practical_TypeScript",
-    "build:next": "npm run build --workspace=NextJS_Server_Rendering",
-    "typecheck:next": "npm run typecheck --workspace=NextJS_Server_Rendering"
+    "build:next": "npm run build --workspace=NextJS_Server_Rendering --if-present",
+    "typecheck:next": "npm run typecheck --workspace=NextJS_Server_Rendering --if-present"
   },
   "dependencies": {
     "react": "19.3.1",
