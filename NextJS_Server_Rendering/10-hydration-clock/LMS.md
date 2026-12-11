@@ -1,6 +1,6 @@
 # 10. Согласованный server/client render часов
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/10-hydration-clock)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/10-hydration-clock) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/30a80dc36709510e4ebc4856ca3c2e6a8c1d1daf)
 
 Исходный hydration-clock сохранён отдельным компонентом examples/broken-clock.tsx и доступен на явно диагностическом /broken-clock. Он намеренно даёт разные server/client label и время во время render. Исправленный /clock начинает с одинакового null-состояния и нейтрального текста «Время появится после загрузки JavaScript.». useEffect после mount читает локальное время браузера и запускает интервал с очисткой. До загрузки JavaScript показан корректный placeholder, а не неточное текущее время. suppressHydrationWarning и отключение SSR не используются. Требование нулевых hydration warning проверяется на исправленном маршруте; отдельный исходный пример воспроизводит дефект.
 

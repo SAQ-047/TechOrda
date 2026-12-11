@@ -1,6 +1,6 @@
 # 08. Явные стратегии кэширования
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/08-explicit-fetch-cache)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/08-explicit-fetch-cache) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/37ad3d01b11eedfb78b4e45195addc45168f7c71)
 
 Оба маршрута рендерятся на каждом запросе после connection(), чтобы отдельно наблюдать Data Cache. /fresh-catalog явно использует cache: no-store; /cached-catalog — cache: force-cache и next.revalidate: 10. Противоречащих опций в одном fetch нет. Свежий HTTP-ответ backend и HTML страницы фиксируются отдельно: новый server render может использовать старые данные из Data Cache. Все наблюдения получены через production build/start и новые HTTP-запросы, без влияния клиентского Router Cache.
 

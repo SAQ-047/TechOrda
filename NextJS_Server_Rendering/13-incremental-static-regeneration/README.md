@@ -1,6 +1,6 @@
 # 13. Incremental Static Regeneration
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/13-incremental-static-regeneration) · [Код для LMS](LMS.md)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/13-incremental-static-regeneration) · [Код для LMS](LMS.md) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/ed25cbb831a21f4eb9338b82d9cd061842f450b7)
 
 Статический /isr-catalog задаёт revalidate: 10 и читает backend через force-cache с next.revalidate: 10. no-store в этой стратегии отсутствует. Backend нужен во время build. После истечения интервала обновление запускается запросом: первый ответ может остаться старым, пока новая страница формируется в фоне. Следующий запрос после завершения обновления получает новый снимок. Это ISR, а не no-store и не таймер, автоматически обновляющий открытый браузер каждые 10 секунд.
 

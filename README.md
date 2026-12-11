@@ -24,6 +24,15 @@ npm run dev:01
 - [06. Загрузка данных в Server Component](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/06-server-course-fetch)
 - [07. Параллельные серверные запросы](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/07-parallel-server-requests)
 
+- [08. Явные стратегии кэширования](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/08-explicit-fetch-cache)
+- [09. Инвалидация каталога по тегу](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/09-tag-cache-invalidation)
+- [10. Согласованный server/client render часов](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/10-hydration-clock)
+- [11. Динамический live-каталог](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/11-dynamic-live-catalog)
+- [12. Статические карточки курсов](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/12-static-course-generation)
+- [13. Incremental Static Regeneration](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/13-incremental-static-regeneration)
+- [14. Независимые секции Suspense](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/14-independent-suspense-streams)
+- [15. Карта стратегий рендеринга](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/15-rendering-strategy-map)
+
 ## Папки заданий по TypeScript
 
 - [01. Props и состояние карточки](https://github.com/SAQ-047/TechOrda/tree/main/Practical_TypeScript/01-props-state-contract)
@@ -57,3 +66,5 @@ npm run dev:01
 Один `node_modules` и `package-lock.json` находятся в корне `TechOrda`. Установка: `npm ci` из корня или `npm --prefix .. ci` из папки курса. Команды `npm run dev:NN` выполняются из соответствующего курса. `npm run build` в корне собирает все задания трёх курсов; `npm run typecheck` проверяет TypeScript.
 
 Для Next.js: `npm run build:next` и `npm run typecheck:next` из корня. Dev/production-команды: `npm run dev:NN` / `npm run start:NN` из `NextJS_Server_Rendering`.
+
+Общая сборка Next.js теперь включает ISR-примеры 13/15: сначала запустите `npm run stand` из `NextJS_Server_Rendering`, а в терминале сборки задайте `COURSE_API_URL=http://127.0.0.1:3001`.

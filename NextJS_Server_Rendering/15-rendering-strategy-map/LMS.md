@@ -1,6 +1,6 @@
 # 15. Карта стратегий рендеринга
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/15-rendering-strategy-map)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/15-rendering-strategy-map) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/f94187fd525f3ddfdfa6568e21be2345b02535d6)
 
 Три маршрута выбирают стратегию по свойствам данных. /reference использует стабильный локальный fixture и формируется при build. /catalog читает backend и допускает краткое устаревание через ISR 10 секунд. /live-catalog читает backend на каждом запросе без общего кэша. Главная страница показывает карту источников, допустимого устаревания, момента чтения и обновления. PATCH backend не изменяет отдельный локальный fixture справки; для обновления справки нужны изменение её источника и build. Авторизация не добавлялась.
 

@@ -1,6 +1,6 @@
 # 14. Независимые секции Suspense
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/14-independent-suspense-streams)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/14-independent-suspense-streams) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/9204a663a5db0482e87edbdb10b3a0746e39ce84)
 
 Страница сразу возвращает заголовок и две отдельные Suspense-границы. Независимые async Server Components сами запускают GET /courses с delay=200 и delay=1800, без общего await выше границ. Fallback различимы по секциям. Журнал фиксирует start/end/error одного запуска. Ошибка источника превращается в отдельное сообщение этой секции и не выдаётся за loading или успешный пустой ответ; соседняя секция остаётся доступной. Время появления в браузере зависит также от транспорта, буферизации, JavaScript и планирования React, поэтому точный визуальный интервал не обещается.
 

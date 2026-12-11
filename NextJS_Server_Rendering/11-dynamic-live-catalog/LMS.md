@@ -1,6 +1,6 @@
 # 11. Динамический live-каталог
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/11-dynamic-live-catalog)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/11-dynamic-live-catalog) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/cc300bd3aee720f47e01e1ff7a3c292298d67606)
 
 Маршрут /live-catalog явно задаёт dynamic: force-dynamic и читает /courses с cache: no-store. Каждый новый HTTP-запрос выполняет Server Component, ожидает backend, проверяет response.ok и Course[], затем формирует HTML/RSC. Здесь данные и снимок страницы относятся к текущему запросу. Они не являются значениями, вычисленными при build; изменение title на стенде видно следующим запросом без rebuild или перезапуска Next.js.
 

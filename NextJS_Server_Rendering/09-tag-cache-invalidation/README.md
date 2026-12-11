@@ -1,6 +1,6 @@
 # 09. Инвалидация каталога по тегу
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/09-tag-cache-invalidation) · [Код для LMS](LMS.md)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/09-tag-cache-invalidation) · [Код для LMS](LMS.md) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/3b91a2b4413a3ab70ae8dc978d60ff24a40be72f)
 
 Чтение каталога явно кэшируется и помечается тегом catalog-courses. Только локальный POST /api/invalidate вызывает `revalidateTag(COURSES_TAG, 'max')` с двухаргументной сигнатурой Next.js 16.5.1. Выбран profile max: следующий запрос может вернуть старый результат и запустить обновление; последующий запрос после завершения получит свежие данные. Обработчик проверяет INVALIDATION_SECRET из окружения сервера. Секрет не передаётся в props, URL, клиентский JavaScript или ответ API. Значение тега фиксировано на сервере. GET не реализован и возвращает 405; неавторизованный POST — 403. Обычная GET-навигация кэш не инвалидирует.
 

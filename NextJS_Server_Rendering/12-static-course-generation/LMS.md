@@ -1,6 +1,6 @@
 # 12. Статические карточки курсов
 
-[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/12-static-course-generation)
+[Папка решения на GitHub](https://github.com/SAQ-047/TechOrda/tree/main/NextJS_Server_Rendering/12-static-course-generation) · [Проверяемый коммит](https://github.com/SAQ-047/TechOrda/commit/b92ba924960a7b65512a1cc97ac7a90ab86ff5a9)
 
 generateStaticParams возвращает четыре id из локального courses.json. dynamic: force-static, dynamicParams: false и revalidate: false совместимы с выключенными Cache Components. Карточки создаются при build. Изменение только исходного JSON не меняет уже собранную карточку; нужна новая сборка и запуск её результата. Выбранная политика неизвестного id — 404 для пути, не сгенерированного при build. Страницы не используют auth, cookies или backend. После эксперимента исходный fixture восстановлен и финальная сборка повторена, чтобы checkout оставался воспроизводимым.
 
