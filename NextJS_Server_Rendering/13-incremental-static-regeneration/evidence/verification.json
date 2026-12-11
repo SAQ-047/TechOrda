@@ -1,0 +1,95 @@
+{
+  "task": 13,
+  "folder": "13-incremental-static-regeneration",
+  "status": "PASS",
+  "mode": "next build + next start",
+  "next": "16.5.1",
+  "cacheComponents": false,
+  "checkedAt": "2026-12-11T10:58:03.675Z",
+  "directAndClientNavigation": true,
+  "singleHeader": true,
+  "mobileWidth320": true,
+  "browserBackendRequests": 0,
+  "normalRouteHydrationErrors": 0,
+  "initialBackend": {
+    "id": "react",
+    "title": "React-интерфейсы",
+    "category": "frontend",
+    "seats": 12,
+    "version": 1
+  },
+  "initial": {
+    "url": "http://127.0.0.1:5313/isr-catalog",
+    "status": 200,
+    "title": "React-интерфейсы",
+    "renderedAt": "2026-12-11T10:57:52.364Z",
+    "cache": "HIT",
+    "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+    "observedAt": "2026-12-11T10:57:53.092Z"
+  },
+  "changed": {
+    "id": "react",
+    "title": "React — ISR обновление 13",
+    "category": "frontend",
+    "seats": 12,
+    "version": 2
+  },
+  "freshBackend": {
+    "id": "react",
+    "title": "React — ISR обновление 13",
+    "category": "frontend",
+    "seats": 12,
+    "version": 2
+  },
+  "beforeExpiry": {
+    "url": "http://127.0.0.1:5313/isr-catalog",
+    "status": 200,
+    "title": "React-интерфейсы",
+    "renderedAt": "2026-12-11T10:57:52.364Z",
+    "cache": "HIT",
+    "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+    "observedAt": "2026-12-11T10:57:53.100Z"
+  },
+  "firstAfterExpiry": {
+    "url": "http://127.0.0.1:5313/isr-catalog",
+    "status": 200,
+    "title": "React-интерфейсы",
+    "renderedAt": "2026-12-11T10:57:52.364Z",
+    "cache": "STALE",
+    "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+    "observedAt": "2026-12-11T10:58:02.907Z"
+  },
+  "final": {
+    "url": "http://127.0.0.1:5313/isr-catalog",
+    "status": 200,
+    "title": "React — ISR обновление 13",
+    "renderedAt": "2026-12-11T10:58:02.930Z",
+    "cache": "HIT",
+    "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+    "observedAt": "2026-12-11T10:58:03.187Z"
+  },
+  "polls": [
+    {
+      "url": "http://127.0.0.1:5313/isr-catalog",
+      "status": 200,
+      "title": "React-интерфейсы",
+      "renderedAt": "2026-12-11T10:57:52.364Z",
+      "cache": "STALE",
+      "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+      "observedAt": "2026-12-11T10:58:02.921Z"
+    },
+    {
+      "url": "http://127.0.0.1:5313/isr-catalog",
+      "status": 200,
+      "title": "React — ISR обновление 13",
+      "renderedAt": "2026-12-11T10:58:02.930Z",
+      "cache": "HIT",
+      "cacheControl": "s-maxage=10, stale-while-revalidate=31535990",
+      "observedAt": "2026-12-11T10:58:03.187Z"
+    }
+  ],
+  "revalidateSeconds": 10,
+  "buildsDuringMutation": 0,
+  "serverConfigurationAbsentFromClientChunks": true,
+  "cleanProductionBuild": true
+}

@@ -1,0 +1,28 @@
+
+> techorda-next-13-incremental-static-regeneration@1.0.0 build
+> next build
+
+▲ Next.js 16.5.1 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 29ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.7s
+  Running TypeScript ...
+  Finished TypeScript in 482ms ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/5) ...
+  Generating static pages using 3 workers (1/5)
+  Generating static pages using 3 workers (2/5)
+  Generating static pages using 3 workers (3/5)
+✓ Generating static pages using 3 workers (5/5) in 197ms
+  Finalizing page optimization ...
+
+Route (app)       Revalidate  Expire
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+└ ○ /isr-catalog         10s      1y
+
+
+○  (Static)  prerendered as static content
