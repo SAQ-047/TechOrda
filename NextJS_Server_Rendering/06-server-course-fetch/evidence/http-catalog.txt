@@ -1,0 +1,5 @@
+GET /catalog (direct HTTP, no browser JavaScript)
+Status: 200
+Content-Type: text/html; charset=utf-8
+Server-rendered list fragment:
+<ul><li>React-интерфейсы<!-- --> — мест: <!-- -->12</li><li>Типизация данных<!-- --> — мест: <!-- -->0</li><li>Серверный rendering<!-- --> — мест: <!-- -->8</li><li>Проверка поведения UI<!-- --> — мест: <!-- -->5</li></ul>

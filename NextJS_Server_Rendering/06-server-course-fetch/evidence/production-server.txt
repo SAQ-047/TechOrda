@@ -1,0 +1,31 @@
+▲ Next.js 16.5.1
+- Local:         http://127.0.0.1:5306
+- Network:       http://127.0.0.1:5306
+✓ Ready in 161ms
+✓ Running next.config.ts took 45ms
+⨯ Error: courses[0].title: expected a nonempty string
+    at /home/cj/Projects/TechOrda/NextJS_Server_Rendering/06-server-course-fetch/.next/server/chunks/ssr/_1p3gy143ze135._.js:1:639
+    at /home/cj/Projects/TechOrda/NextJS_Server_Rendering/06-server-course-fetch/.next/server/chunks/ssr/_1p3gy143ze135._.js:1:1039
+    at Array.map (<anonymous>)
+    at /home/cj/Projects/TechOrda/NextJS_Server_Rendering/06-server-course-fetch/.next/server/chunks/ssr/_1p3gy143ze135._.js:1:338
+    at /home/cj/Projects/TechOrda/NextJS_Server_Rendering/06-server-course-fetch/.next/server/chunks/ssr/_1p3gy143ze135._.js:1:1060
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  digest: '260775972'
+}
+⨯ Error: Course service HTTP 500
+    at /home/cj/Projects/TechOrda/NextJS_Server_Rendering/06-server-course-fetch/.next/server/chunks/ssr/_1p3gy143ze135._.js:1:1270
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async /home/cj/Projects/TechOrda/NextJS_Server_Rendering/06-server-course-fetch/.next/server/chunks/ssr/_1p3gy143ze135._.js:1:1061 {
+  digest: '1915432588'
+}
+⨯ [TypeError: fetch failed] {
+  digest: '3227098399',
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:3001
+      at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16) {
+    errno: -111,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 3001
+  }
+}

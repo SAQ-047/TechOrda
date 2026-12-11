@@ -1,0 +1,17 @@
+{
+  "task": 6,
+  "folder": "06-server-course-fetch",
+  "mode": "next build + next start",
+  "status": "PASS",
+  "directAndClientNavigation": true,
+  "singleSharedHeader": true,
+  "mobileWidth320": true,
+  "browserBackendRequests": 0,
+  "hydrationErrors": 0,
+  "directHttpContainsCourses": true,
+  "invalidAndHttp500Rejected": true,
+  "emptyState": true,
+  "outageMs": 125,
+  "retryAfterRestart": true,
+  "serverEnvironmentAbsentFromClientChunks": true
+}
