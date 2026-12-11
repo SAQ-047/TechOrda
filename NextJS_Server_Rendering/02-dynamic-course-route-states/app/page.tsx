@@ -1,3 +1,4 @@
-export default function Page() {
-  return <main><h1>Динамическая карточка и состояния маршрута</h1><p>TechOrda · Next.js</p></main>;
+import { redirect } from 'next/navigation';
+export default function Home() {
+  redirect('/catalog');
 }

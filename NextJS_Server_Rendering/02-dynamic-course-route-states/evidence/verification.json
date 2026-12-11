@@ -1,0 +1,12 @@
+{
+  "task": 2,
+  "folder": "02-dynamic-course-route-states",
+  "mode": "next build + next start",
+  "status": "PASS",
+  "directAndClientNavigation": true,
+  "singleSharedHeader": true,
+  "mobileWidth320": true,
+  "browserBackendRequests": 0,
+  "hydrationErrors": 0,
+  "routeStatesAndRetry": true
+}
