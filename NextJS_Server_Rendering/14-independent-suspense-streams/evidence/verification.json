@@ -1,0 +1,90 @@
+{
+  "task": 14,
+  "folder": "14-independent-suspense-streams",
+  "status": "PASS",
+  "mode": "next build + next start",
+  "next": "16.5.1",
+  "cacheComponents": false,
+  "checkedAt": "2026-12-11T10:58:19.057Z",
+  "directAndClientNavigation": true,
+  "singleHeader": true,
+  "mobileWidth320": true,
+  "browserBackendRequests": 0,
+  "normalRouteHydrationErrors": 0,
+  "wire": {
+    "arrivals": {
+      "heading": 114,
+      "fastFallback": 114,
+      "slowFallback": 114,
+      "fast": 332,
+      "slow": 1926
+    },
+    "chunks": [
+      {
+        "ms": 114,
+        "bytes": 1850
+      },
+      {
+        "ms": 115,
+        "bytes": 5332
+      },
+      {
+        "ms": 331,
+        "bytes": 1183
+      },
+      {
+        "ms": 332,
+        "bytes": 1685
+      },
+      {
+        "ms": 1925,
+        "bytes": 1191
+      },
+      {
+        "ms": 1926,
+        "bytes": 864
+      },
+      {
+        "ms": 1927,
+        "bytes": 14
+      }
+    ],
+    "elapsedMs": 1928,
+    "totalBytes": 12119
+  },
+  "fastVisibleWhileSlowPending": true,
+  "independentErrorCases": 2,
+  "serverConfigurationAbsentFromClientChunks": true,
+  "serverRequestTrace": [
+    {
+      "run": "99121cd1",
+      "section": "fast",
+      "event": "start",
+      "ms": 0,
+      "delay": 200
+    },
+    {
+      "run": "99121cd1",
+      "section": "slow",
+      "event": "start",
+      "ms": 4,
+      "delay": 1800
+    },
+    {
+      "run": "99121cd1",
+      "section": "fast",
+      "event": "end",
+      "ms": 303,
+      "delay": 200
+    },
+    {
+      "run": "99121cd1",
+      "section": "slow",
+      "event": "end",
+      "ms": 1891,
+      "delay": 1800
+    }
+  ],
+  "independentStarts": true,
+  "cleanProductionBuild": true
+}

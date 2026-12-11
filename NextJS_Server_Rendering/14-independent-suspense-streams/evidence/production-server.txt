@@ -1,0 +1,104 @@
+▲ Next.js 16.5.1
+- Local:         http://127.0.0.1:5314
+- Network:       http://127.0.0.1:5314
+✓ Ready in 122ms
+✓ Running next.config.ts took 32ms
+use-cache: initializing cache handlers
+use-cache: setting "default" cache handler from default
+use-cache: setting "remote" cache handler from default
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: using memory store for fetch cache
+FileSystemCache: get /route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about APP_PAGE false
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+{"run":"99121cd1","section":"fast","event":"start","ms":0,"delay":200}
+{"run":"99121cd1","section":"slow","event":"start","ms":4,"delay":1800}
+{"run":"99121cd1","section":"fast","event":"end","ms":303,"delay":200}
+{"run":"99121cd1","section":"slow","event":"end","ms":1891,"delay":1800}
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+{"run":"5e11f8ed","section":"fast","event":"start","ms":0,"delay":200}
+{"run":"5e11f8ed","section":"slow","event":"start","ms":0,"delay":1800}
+{"run":"5e11f8ed","section":"fast","event":"end","ms":205,"delay":200}
+{"run":"5e11f8ed","section":"slow","event":"end","ms":1809,"delay":1800}
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+{"run":"56c099c5","section":"fast","event":"start","ms":0,"delay":200}
+{"run":"56c099c5","section":"slow","event":"start","ms":1,"delay":1800}
+{"run":"56c099c5","section":"fast","event":"error","ms":210,"delay":200}
+{"run":"56c099c5","section":"slow","event":"end","ms":1814,"delay":1800}
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+{"run":"ec8bf4e0","section":"fast","event":"start","ms":0,"delay":200}
+{"run":"ec8bf4e0","section":"slow","event":"start","ms":1,"delay":1800}
+{"run":"ec8bf4e0","section":"fast","event":"end","ms":211,"delay":200}
+{"run":"ec8bf4e0","section":"slow","event":"error","ms":1810,"delay":1800}
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+{"run":"971eb0e5","section":"fast","event":"start","ms":0,"delay":200}
+{"run":"971eb0e5","section":"slow","event":"start","ms":0,"delay":1800}
+{"run":"971eb0e5","section":"fast","event":"end","ms":208,"delay":200}
+{"run":"971eb0e5","section":"slow","event":"end","ms":1808,"delay":1800}
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+FileSystemCache: get /route-cache/APP_PAGE/8ea96f8d7e219f7e75d837cc965b244d188bb8a31f6a68f7ebce2a71d28d45fb/$/about APP_PAGE true
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+use-cache: cache handlers already initialized
+IncrementalCache: using filesystem cache handler
+FileSystemCache: memory store already initialized
+{"run":"e618d7d6","section":"fast","event":"start","ms":0,"delay":200}
+{"run":"e618d7d6","section":"slow","event":"start","ms":0,"delay":1800}
