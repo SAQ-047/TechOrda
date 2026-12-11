@@ -1,0 +1,19 @@
+{
+  "task": 5,
+  "folder": "05-server-client-boundary",
+  "mode": "next build + next start",
+  "status": "PASS",
+  "directAndClientNavigation": true,
+  "singleSharedHeader": true,
+  "mobileWidth320": true,
+  "browserBackendRequests": 0,
+  "hydrationErrors": 0,
+  "metadata": {
+    "titles": [
+      "React-интерфейсы | TechOrda",
+      "Типизация данных | TechOrda"
+    ],
+    "notFoundPreserved": true
+  },
+  "favoriteDirectAndClientNavigation": true
+}
